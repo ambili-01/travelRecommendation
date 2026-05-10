@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>TravelBloom</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav>
+
+        <h1>TravelBloom</h1>
+
+        <ul>
+
+            <li><a href="index.html">Home</a></li>
+
+            <li><a href="about.html">About Us</a></li>
+
+            <li><a href="contact.html">Contact Us</a></li>
+
+        </ul>
+
+        <div>
+
+            <input type="text"
+                id="searchInput"
+                placeholder="Search destinations">
+
+            <button onclick="searchRecommendation()">
+                Search
+            </button>
+
+            <button onclick="clearResults()">
+                Clear
+            </button>
+
+        </div>
+
+    </nav>
+
+    <section class="hero">
+
+        <h2>Explore Dream Destinations</h2>
+
+        <p>
+            Discover beaches, temples, and countries
+            around the world.
+        </p>
+
+    </section>
+
+    <div id="results" class="results-grid"></div>
+
+    <script src="travel_recommendation.js"></script>
+
+</body>
+</html>
