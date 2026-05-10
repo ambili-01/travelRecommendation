@@ -6,9 +6,12 @@ async function searchRecommendation() {
         .toLowerCase();
 
     const response =
-        await fetch('travel_recommendation_api.json');
+        await fetch(
+            'travel_recommendation_api.json'
+        );
 
-    const data = await response.json();
+    const data =
+        await response.json();
 
     console.log(data);
 
@@ -19,15 +22,20 @@ async function searchRecommendation() {
 
         results = data.beaches;
 
-    } else if (keyword === 'temple' ||
-               keyword === 'temples') {
+    }
+
+    else if (keyword === 'temple' ||
+             keyword === 'temples') {
 
         results = data.temples;
 
-    } else if (keyword === 'country' ||
-               keyword === 'countries') {
+    }
+
+    else if (keyword === 'country' ||
+             keyword === 'countries') {
 
         results = data.countries;
+
     }
 
     displayResults(results);
@@ -44,16 +52,17 @@ function displayResults(results) {
 
         resultsDiv.innerHTML += `
 
-            <div class="card">
+        <div class="card">
 
-                <img src="${place.imageUrl}"
-                    alt="${place.name}">
+            <img src="${place.imageUrl}"
+                alt="${place.name}">
 
-                <h3>${place.name}</h3>
+            <h3>${place.name}</h3>
 
-                <p>${place.description}</p>
+            <p>${place.description}</p>
 
-            </div>
+        </div>
+
         `;
     });
 }

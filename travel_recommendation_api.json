@@ -1,43 +1,67 @@
 {
   "beaches": [
+
     {
       "name": "Maldives Beach",
+
       "imageUrl": "images/beach1.jpg",
-      "description": "Beautiful tropical beach."
+
+      "description":
+      "Beautiful tropical beach destination."
     },
 
     {
       "name": "Bora Bora",
+
       "imageUrl": "images/beach2.jpg",
-      "description": "Crystal clear water destination."
+
+      "description":
+      "Crystal clear water and relaxing atmosphere."
     }
+
   ],
 
   "temples": [
+
     {
       "name": "Golden Temple",
+
       "imageUrl": "images/temple1.jpg",
-      "description": "Historic spiritual temple."
+
+      "description":
+      "Historic spiritual temple in India."
     },
 
     {
       "name": "Angkor Wat",
+
       "imageUrl": "images/temple2.jpg",
-      "description": "Famous temple in Cambodia."
+
+      "description":
+      "Famous temple in Cambodia."
     }
+
   ],
 
   "countries": [
+
     {
       "name": "Japan",
+
       "imageUrl": "images/japan.jpg",
-      "description": "Technology and tradition together."
+
+      "description":
+      "Modern technology and rich culture."
     },
 
     {
       "name": "Canada",
+
       "imageUrl": "images/canada.jpg",
-      "description": "Beautiful landscapes and cities."
+
+      "description":
+      "Beautiful mountains and cities."
     }
+
   ]
 }
